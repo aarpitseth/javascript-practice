@@ -6,3 +6,5 @@ function abcd(val){
 abcd(function(){
     console.log("Hello World");
 });
+
+console.log("Hii GIthub");
